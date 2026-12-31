@@ -2,7 +2,7 @@
 name: 공통 작업
 about: 기능 코드 밖의 작업입니다. (CI/CD, 배포, 모니터링, 개발 환경, 문서)
 title: "[chore] "
-labels: ""
+labels: chore
 assignees: ""
 ---
 
