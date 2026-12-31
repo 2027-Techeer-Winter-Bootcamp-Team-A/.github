@@ -2,7 +2,7 @@
 name: 기능 개발
 about: 새 기능을 만들거나 기존 기능을 바꿉니다.
 title: "[feat] "
-labels: enhancement
+labels: feat
 assignees: ""
 ---
 
