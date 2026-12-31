@@ -2,7 +2,7 @@
 name: 결정 기록 (ADR)
 about: 기술 결정을 제안하고 논의합니다. 확정되면 docs/adr 에 문서로 남깁니다.
 title: "[ADR] "
-labels: documentation
+labels: adr
 assignees: ""
 ---
 
